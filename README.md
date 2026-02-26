@@ -1,4 +1,4 @@
-# Amazon Desktop (Unofficial Wrapper)
+# Amazon Desktop (Unofficial)
 
 **This is a desktop application — not a website.**
 
